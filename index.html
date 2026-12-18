@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Portal Desa</title>
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="content.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<main>
+<section class="hero" id="beranda">
+<img id="cover" alt="" fetchpriority="high">
+<div class="wrap stage">
+<div class="intro">
+<div class="eyebrow">Selamat datang di</div>
+<h1></h1>
+<p id="location"></p>
+<a class="explore" href="#jelajah">Jelajahi Desa</a>
+</div>
+<div class="slider">
+<span id="position" aria-live="polite"></span>
+<button aria-label="Foto sebelumnya" data-icon="left"></button>
+<button aria-label="Foto berikutnya" data-icon="right"></button>
+</div>
+</div>
+</section>
+<div class="wrap">
+<div id="jelajah"></div>
+<section id="berita" class="block">
+<div class="heading"><h2>Berita Desa</h2><a href="berita.html">Lihat Semua</a></div>
+<div class="grid" id="stories"></div>
+</section>
+</div>
+<section id="data"><div class="wrap"><div class="heading"><h2>Desa dalam Angka</h2><a href="infografis.html">Lihat Detail</a></div><div id="stats"></div></div></section>
+<section class="wrap block" id="potensi"><div class="heading"><h2>Potensi Desa</h2><a href="potensi-desa.html">Lihat Semua</a></div><div class="grid" id="features"></div></section>
+</main>
+</body>
+</html>
