@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Daftar Demo · Admin Desa</title>
+<link rel="icon" href="/admin/logo.svg">
+<link rel="stylesheet" href="/admin/login.css">
+<script defer src="/demo-store.js"></script><script defer src="/admin/register.js"></script>
+</head>
+<body>
+<main class="shell">
+ <aside class="intro" aria-label="Admin Desa">
+  <div class="brand"><img src="/admin/logo.svg" alt=""><span>Admin Desa</span></div>
+  <div class="intro-copy"><span class="eyebrow">DEMO WEBSITE DESA</span><h1>Kelola contoh website desa milikmu.</h1><p>Ubah informasi di admin dan lihat hasilnya pada halaman publik. Demo orang lain tetap terpisah.</p></div>
+  <span class="intro-foot">Portal pengelolaan desa</span>
+ </aside>
+ <section class="form-side">
+  <div class="mobile-brand"><img src="/admin/logo.svg" alt=""> Admin Desa</div>
+  <div class="form-wrap">
+   <span class="section-label">AKUN DEMO BARU</span>
+   <h2>Daftar untuk mencoba</h2>
+   <p class="description">Buat ruang demo baru di browser ini. Data contoh akan langsung tersedia untuk kamu ubah.</p>
+   <p id="message" class="message" role="alert" hidden></p>
+   <form id="register-form">
+    <label for="register-name">Nama kamu</label><input id="register-name" name="name" autocomplete="name" minlength="2" maxlength="40" required autofocus>
+    <label for="register-username">Nama pengguna</label><input id="register-username" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" minlength="3" maxlength="24" pattern="[a-zA-Z0-9._-]+" required>
+    <p class="demo-help">Akun demo ini tidak memakai kata sandi. Data hanya ada di browser ini dan berlaku 24 jam.</p>
+    <button class="submit" type="submit">Buat akun demo</button>
+   </form>
+   <p class="auth-switch" id="login-link">Sudah punya akun demo di browser ini? <a href="/admin/login.html">Masuk lagi</a></p>
+   <div class="form-foot"><a href="/">← Lihat website publik</a><span>Admin Desa</span></div>
+  </div>
+ </section>
+</main>
+</body>
+</html>

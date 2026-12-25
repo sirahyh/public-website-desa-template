@@ -1,0 +1,47 @@
+:root{font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#17352e;background:#fafaf6}
+*{box-sizing:border-box}
+body{margin:0}
+.shell{min-height:100dvh;display:grid;grid-template-columns:minmax(370px,42%) minmax(0,1fr)}
+.intro{background:#165843;color:white;padding:42px clamp(32px,5vw,82px);display:flex;flex-direction:column;justify-content:space-between}
+.brand,.mobile-brand{display:flex;align-items:center;gap:12px;font-size:21px;font-weight:800;letter-spacing:-.5px}
+.brand img,.mobile-brand img{width:43px;height:43px;object-fit:contain}
+.intro-copy{max-width:510px}
+.eyebrow,.section-label{display:block;font-size:11px;font-weight:800;letter-spacing:1.6px}
+.eyebrow{color:#c6e5d6}
+.intro h1{font-size:clamp(36px,4vw,59px);line-height:1.1;letter-spacing:-2px;margin:19px 0 19px}
+.intro p{font-size:16px;line-height:1.65;color:#dceee4;max-width:450px}
+.intro-foot{font-size:12px;color:#c6e5d6}
+.form-side{padding:40px clamp(28px,7vw,110px);display:grid;place-items:center}
+.mobile-brand{display:none}
+.form-wrap{width:min(440px,100%)}
+.section-label{color:#24755a}
+h2{font-size:31px;line-height:1.2;letter-spacing:-1px;margin:13px 0 8px}
+.description{color:#64776c;line-height:1.6;margin:0 0 30px}
+form{display:grid;gap:10px}
+form[hidden],.message[hidden]{display:none}
+form>label:not(.show-password){font-size:13px;font-weight:700;margin-top:8px}
+form>input{width:100%;height:48px;padding:0 14px;border:1px solid #d7e2da;border-radius:10px;background:white;color:#17352e;font:inherit;outline-color:#24755a}
+form>input:focus{border-color:#24755a;box-shadow:0 0 0 3px #24755a1c}
+form small{color:#64776c;margin:-4px 0 1px}
+.show-password{display:flex;align-items:center;gap:9px;color:#52675c;font-size:13px;margin:7px 0 5px;cursor:pointer}
+.show-password input{accent-color:#165843}
+.submit{height:48px;background:#165843;color:white;border:0;border-radius:10px;font:inherit;font-weight:750;cursor:pointer;margin-top:3px}
+.submit:hover{background:#0e4735}
+.submit:disabled{opacity:.65;cursor:wait}
+.message{background:#fff0ed;color:#a9362d;border:1px solid #f4d0cb;border-radius:9px;padding:12px 14px;line-height:1.5;margin:0 0 18px}
+.demo-help{color:#64776c;font-size:12px;line-height:1.55;margin:4px 0}
+.previous-title{color:#52675c;font-size:13px;font-weight:700;margin:28px 0 10px}
+#previous-list{display:grid;gap:8px}
+.previous-demo{width:100%;border:1px solid #d7e2da;border-radius:10px;background:#fff;padding:11px 13px;display:flex;align-items:center;justify-content:space-between;gap:10px;color:#17352e;font:inherit;text-align:left;cursor:pointer}
+.previous-demo:hover{border-color:#24755a;background:#f2f8f4}
+.previous-demo small{display:block;color:#64776c;margin-top:3px}
+.previous-demo b{font-size:14px}
+.auth-switch{color:#64776c;font-size:13px;line-height:1.5;margin:23px 0 0}
+.auth-switch a{color:#165843;font-weight:750;text-decoration:none}
+.auth-switch a:hover{text-decoration:underline}
+.auth-switch[hidden]{display:none}
+.form-foot{display:flex;justify-content:space-between;gap:20px;border-top:1px solid #e4e8e2;margin-top:38px;padding-top:20px;color:#829188;font-size:12px}
+.form-foot a{color:#165843;text-decoration:none;font-weight:650}
+.form-foot a:hover{text-decoration:underline}
+@media(max-width:800px){.shell{grid-template-columns:1fr}.intro{display:none}.form-side{display:block;padding:32px 22px}.mobile-brand{display:flex;margin-bottom:clamp(45px,10vh,90px)}.form-wrap{margin:0 auto}}
+@media(max-width:420px){h2{font-size:27px}.form-side{padding:25px 19px}}

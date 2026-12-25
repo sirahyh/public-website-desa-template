@@ -2,3 +2,8 @@
 AGENTS.md
 .env
 node_modules/
+data.json
+data.json.tmp
+users.json
+users.json.tmp
+dist/

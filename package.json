@@ -1,0 +1,1 @@
+{"name":"website-desa","private":true,"scripts":{"start":"node server.js","build:demo":"node build-demo.js","test":"node --test server.test.js infografis.test.js demo-store.test.js"},"engines":{"node":">=18"}}

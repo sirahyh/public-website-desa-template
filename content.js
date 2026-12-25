@@ -21,12 +21,12 @@ const desa = {
   statistik: [['Penduduk','4.286'],['Kepala keluarga','1.312'],['Luas wilayah','6,42 km²'],['Dusun','4']],
   penduduk: [['Laki-laki','2.142'],['Perempuan','2.144'],['Rukun warga','8'],['Rukun tetangga','32']],
   infografis: [
-    {judul:'Penduduk',icon:'hall',keterangan:'Komposisi penduduk berdasarkan jenis kelamin',satuan:'jiwa',data:[['Laki-laki',2142],['Perempuan',2144]]},
-    {judul:'Kelompok Umur',icon:'chart',keterangan:'Sebaran penduduk menurut usia',satuan:'jiwa',data:[['0–5 tahun',320],['6–12 tahun',580],['13–17 tahun',710],['18–39 tahun',1550],['40–59 tahun',770],['60 tahun ke atas',356]]},
-    {judul:'Dusun',icon:'pin',keterangan:'Jumlah penduduk di setiap dusun',satuan:'jiwa',data:[['Krajan',1230],['Wanasari',1040],['Ngadirejo',980],['Tegalrejo',1036]]},
-    {judul:'Status Perkawinan',icon:'file',keterangan:'Status perkawinan seluruh penduduk',satuan:'jiwa',data:[['Belum kawin',1690],['Kawin',2330],['Cerai hidup',180],['Cerai mati',86]]},
-    {judul:'Pendidikan',icon:'gallery',keterangan:'Pendidikan terakhir dan penduduk usia sekolah',satuan:'jiwa',data:[['Belum atau tidak sekolah',510],['SD/sederajat',870],['SMP/sederajat',1190],['SMA/sederajat',950],['Diploma',580],['Sarjana ke atas',186]]},
-    {judul:'Mata Pencaharian',icon:'leaf',keterangan:'Sebaran pekerjaan dan kegiatan utama',satuan:'jiwa',data:[['Petani',1020],['Wiraswasta',540],['Pedagang',320],['Karyawan',410],['Jasa dan lainnya',250],['Pelajar dan belum bekerja',1746]]}
+    {judul:'Penduduk',icon:'hall',chartType:'comparison',keterangan:'Komposisi penduduk berdasarkan jenis kelamin',satuan:'jiwa',data:[['Laki-laki',2142],['Perempuan',2144]]},
+    {judul:'Kelompok Umur',icon:'chart',chartType:'vertical-bar',keterangan:'Sebaran penduduk menurut usia',satuan:'jiwa',data:[['0–5 tahun',320],['6–12 tahun',580],['13–17 tahun',710],['18–39 tahun',1550],['40–59 tahun',770],['60 tahun ke atas',356]]},
+    {judul:'Dusun',icon:'pin',chartType:'horizontal-bar',keterangan:'Jumlah penduduk di setiap dusun',satuan:'jiwa',data:[['Krajan',1230],['Wanasari',1040],['Ngadirejo',980],['Tegalrejo',1036]]},
+    {judul:'Status Perkawinan',icon:'file',chartType:'donut',keterangan:'Status perkawinan seluruh penduduk',satuan:'jiwa',data:[['Belum kawin',1690],['Kawin',2330],['Cerai hidup',180],['Cerai mati',86]]},
+    {judul:'Pendidikan',icon:'gallery',chartType:'horizontal-bar',keterangan:'Pendidikan terakhir dan penduduk usia sekolah',satuan:'jiwa',data:[['Belum atau tidak sekolah',510],['SD/sederajat',870],['SMP/sederajat',1190],['SMA/sederajat',950],['Diploma',580],['Sarjana ke atas',186]]},
+    {judul:'Mata Pencaharian',icon:'leaf',chartType:'cards',keterangan:'Sebaran pekerjaan dan kegiatan utama',satuan:'jiwa',data:[['Petani',1020],['Wiraswasta',540],['Pedagang',320],['Karyawan',410],['Jasa dan lainnya',250],['Pelajar dan belum bekerja',1746]]}
   ],
   galeri: [
     ['senam.jpg','Senam pagi bersama warga','Senam bersama di lapangan desa'],
@@ -57,3 +57,5 @@ const desa = {
     ['desa.jpg','Wisata pematang sawah','Rute jalan kaki sepanjang 2,5 km dimulai di balai desa dan melewati teras sawah hingga mata air. Pemandu lokal menerima kunjungan pada Sabtu dan Minggu pukul 06.00–09.00 WIB.']
   ]
 }
+desa.berita.forEach((item,index)=>{item.id=`berita-${index+1}`})
+if (typeof module !== 'undefined') module.exports = desa
